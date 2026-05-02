@@ -92,6 +92,7 @@
 | [Golden Ratio](https://grtcalculator.com/)                                                               | Golden Ratio Typography Calculator                                                                   |
 | [FontSpark](https://fontspark.app/)                                                                      | Discover Better Fonts                                                                                |
 | [FontPair](https://fontpair.co/)                                                                         | Helps you pair Google Fonts together                                                                 |
+| [FontsWiki](https://fontswiki.com/)                                                                       | Searchable font catalog with free alternatives, pairings, and fonts-in-use references                 |
 | [Font Space](https://www.fontspace.com/)                                                                 | A designer-centered free font website that has quick customizable previews                           |
 | [Abstract Fonts](http://www.abstractfonts.com/)                                                          | Fonts free for personal and commercial use                                                           |
 | [Free Typography](https://freetypography.com/)                                                           | A list of high quality fonts                                                                         |
